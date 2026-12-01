@@ -1,0 +1,12 @@
+export { Orchestrator } from './core/orchestrator.js';
+export { classifyIntent, INTENT_TYPES } from './core/intent-router.js';
+export { ApprovalManager } from './core/approval-manager.js';
+export { config, validateConfig } from './config/index.js';
+export { AIProvider } from './providers/ai-provider.js';
+export { GroqProvider } from './providers/groq.provider.js';
+export { createProvider } from './providers/index.js';
+export { scanProject } from './context/project-scanner.js';
+export { getOrGenerateProjectContext } from './context/project-context.js';
+export { isSafeFile, assertSafePath, sanitizeContent } from './context/security-filter.js';
+export { TOOL_DEFINITIONS, executeTool, getReadOnlyToolDefinitions, getAllToolDefinitions } from './tools/tool-registry.js';
+export { pickFolderWithNativeDialog } from './utils/folder-picker.js';

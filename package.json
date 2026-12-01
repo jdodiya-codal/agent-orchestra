@@ -1,0 +1,27 @@
+{
+  "name": "agent-orchestra",
+  "version": "1.0.0",
+  "description": "A lightweight, extensible Node.js AI coding and project assistant powered by Groq API",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "agent-orchestra": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "serve": "node bin/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "groq",
+    "coding-assistant",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "groq-sdk": "^1.6.0"
+  }
+}
